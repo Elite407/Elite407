@@ -1,9 +1,9 @@
 <!-- ══════════════════════════ HEADER ══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a5f,100:2094F3&height=200&section=header&text=Pranamya%20Sanghvi&fontSize=52&fontColor=e0f0ff&animation=fadeIn&fontAlignY=36&desc=Computational%20Science%20%C2%B7%20ML%20Enthusiast&descAlignY=57&descSize=17" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a5f,100:2094F3&height=200&section=header&text=Pranamya%20Sanghvi&fontSize=52&fontColor=e0f0ff&animation=fadeIn&fontAlignY=36&desc=Systems%20%26%20Backend%20Engineer%20%C2%B7%20ML%20Enthusiast&descAlignY=57&descSize=17" width="100%" alt="header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1300&color=2094F3&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Pranamya+Sanghvi+%F0%9F%91%8B;Computational+Science+%26+ML+Enthusiast;Physics+%26+Mathematics+Lover;Building+ML+models+%26+solving+problems" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1300&color=2094F3&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Pranamya+Sanghvi+%F0%9F%91%8B;Building+fault-tolerant+systems+in+C;Shipping+backend+services+with+Java+%26+Spring+Boot;Physics%2C+Math+%26+ML+on+the+side" alt="typing"/>
 
 <br/>
 
@@ -26,27 +26,31 @@
 class Pranamya:
     def __init__(self):
         self.name = "Pranamya Sanghvi"
-        self.role = ["Computational Scientist", "ML Enthusiast"]
+        self.role = ["Systems & Backend Engineer", "ML Enthusiast"]
         self.education = "B.Tech ICT-CS @ DA-IICT (DAU) · 3rd year"
 
     def get_passion(self):
         return {
-            "domains": ["Machine Learning", "Computational Science"],
-            "interests": ["Physics", "Mathematics", "Systems Programming"],
+            "domains": ["Systems Programming", "Backend Engineering", "Machine Learning"],
+            "interests": ["Computer Networks", "Physics", "Mathematics"],
             "competitive_programming": "LogicsLord on Codeforces & LeetCode"
         }
 
     def get_focus(self):
         return {
-            "building": "ML models & data pipelines",
-            "stack": ["Python", "scikit-learn", "NumPy", "Pandas"],
-            "tools": ["Jupyter", "Docker", "PostgreSQL"]
+            "building": [
+                "Fault-tolerant file distribution service in C (sockets + pthreads)",
+                "Ride-hailing backend on Spring Boot + PostgreSQL",
+                "ML pipelines for time-series forecasting"
+            ],
+            "stack": ["C", "Java", "Python", "C++"],
+            "tools": ["POSIX Threads & Sockets", "Spring Boot", "PostgreSQL", "Docker"]
         }
 
     def get_goals(self):
         return {
-            "learning": ["Data Structures & Algorithms", "Advanced ML"],
-            "looking_to_collaborate": ["Numerical Analysis", "Competitive Programming"]
+            "learning": ["Distributed Systems", "Advanced Data Structures & Algorithms"],
+            "looking_to_collaborate": ["Systems Programming", "Competitive Programming"]
         }
 ```
 
@@ -62,8 +66,19 @@ class Pranamya:
 
 **Languages**<br><br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python" />
 </a>
+
+<br><br>
+
+**Backend & Systems**<br><br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=spring,bash" />
+</a>
+<br><br>
+<img src="https://img.shields.io/badge/POSIX%20Threads-003B57?style=for-the-badge&logo=linux&logoColor=white" alt="pthreads" />
+<img src="https://img.shields.io/badge/TCP%2FIP%20Sockets-003B57?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Sockets" />
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
 
 <br><br>
 
@@ -82,7 +97,7 @@ class Pranamya:
 
 **Databases**<br><br>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+  <img src="https://skillicons.dev/icons?i=postgres" />
 </a>
 
 <br><br>
@@ -118,6 +133,30 @@ class Pranamya:
 <tr>
 <td width="50%" valign="top" align="center">
 
+### 🌐 Fault-Tolerant File Distribution Service
+
+<a href="https://github.com/Elite407/Fault-Tolerant-Topic-based-File-Distribution-Service">Source</a>
+
+<p align="left">A topic-based binary file distribution service in C built on raw TCP sockets and POSIX threads, with stateful session checkpointing, resumption, and parallel multi-connection streaming for fault tolerance.</p>
+
+`C` `POSIX Sockets` `pthreads` `Computer Networks`
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🚕 CommuterService
+
+<a href="https://github.com/Elite407/CommuterService">Source</a>
+
+<p align="left">Backend architecture for a ride-hailing platform — passenger/partner management, trip coordination, Haversine-based dynamic pricing, and a wallet system with optimistic locking, built on Spring Boot & PostgreSQL.</p>
+
+`Java` `Spring Boot` `PostgreSQL` `REST API`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
 ### 📈 Sales Forecasting
 
 <a href="https://sales-forecasting-v001.streamlit.app/">Live</a> · <a href="https://github.com/Elite407/sales-forecasting">Source</a>
@@ -129,15 +168,14 @@ class Pranamya:
 </td>
 <td width="50%" valign="top" align="center">
 
-### 💼 StockVault
+### 🎮 TetraBlitz
 
-<a href="https://github.com/Elite407/StockVault---Portfolio-Management-system">Source</a>
+<a href="https://github.com/Elite407/TetraBlitz">Source</a>
 
-<p align="left">A Portfolio Management System for tracking, analyzing, and managing stock investments with real-time data and performance metrics.</p>
+<p align="left">A tetromino (Tetris) game built from scratch in C++ — covers piece rotation, collision detection, line clearing, and real-time game-loop rendering.</p>
 
-`Portfolio Management` `SQL` `Python`
+`C++` `Game Dev` `Real-Time Rendering`
 
-</td>
 </td>
 </tr>
 </table>
