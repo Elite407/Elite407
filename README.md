@@ -55,7 +55,7 @@ class Pranamya:
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1e3a5f,100:2094F3&height=3" width="100%"/>
-
+ 
 <!-- ══════════════════════════ TECH STACK ══════════════════════════ -->
 
 ## ⚡ Tech Stack
