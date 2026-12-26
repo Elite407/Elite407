@@ -175,18 +175,18 @@ class Pranamya:
 
 ### 🎓 MySlate
 
-<a href="https://github.com/Elite407/MySlate">Source</a>
+<a href="https://github.com/Elite407/MySlate">Source</a> · <a href="https://pranamya-sanghvi-portfolio.vercel.app/#work/myslate">Case study</a>
 
 <p align="left">Full-stack e-learning platform with 51 REST endpoints across 9 tables, JWT/OAuth2 auth, and a React frontend. Diagnosed a 5N+1 query bottleneck and cut catalog p95 latency from 7.7s to 118ms (65×) using batched JPQL and Caffeine cache under k6 load, backed by 566 JUnit/Mockito tests.</p>
 
-`Java` `Spring Boot` `React` `PostgreSQL` `Redis` `Docker` `k6`
+`Java` `Spring Boot` `React` `PostgreSQL` `Caffeine` `Redis` `Docker` `k6`
 
 </td>
 <td width="50%" valign="top" align="center">
 
 ### 📈 Retail Sales Forecasting
 
-<a href="https://sales-forecasting-v001.streamlit.app/">Live</a> · <a href="https://github.com/Elite407/sales-forecasting">Source</a>
+<a href="https://sales-forecasting-v001.streamlit.app/">Live</a> · <a href="https://github.com/Elite407/sales-forecasting">Source</a> · <a href="https://pranamya-sanghvi-portfolio.vercel.app/#work/retail-forecasting">Case study</a>
 
 <p align="left">End-to-end demand forecasting and explainability pipeline over 3.4M Corporación Favorita retail rows. Benchmarked ARIMA, SARIMA, Prophet, and bottom-up LightGBM (5.42% MAPE / −49.3% MAE vs SARIMA), paired with SHAP TreeExplainer and a guardrailed Gemini analyst across a 7-tab Streamlit dashboard.</p>
 
@@ -210,7 +210,7 @@ class Pranamya:
 
 ### 💼 StockVault
 
-<a href="https://github.com/Elite407/StockVault---Portfolio-Management-system">Source</a>
+<a href="https://github.com/Elite407/StockVault---Portfolio-Management-system">Source</a> · <a href="https://pranamya-sanghvi-portfolio.vercel.app/#work/stockvault">Case study</a>
 
 <p align="left">Portfolio management and stock brokerage database system built on a 14-table BCNF-normalized PostgreSQL schema with 9 PL/pgSQL triggers automating order validation, holdings upserts, settlement, and audit logging, plus 19 targeted indexes achieving up to 900× read speedup at 1M rows.</p>
 
@@ -223,9 +223,9 @@ class Pranamya:
 
 ### 🌐 resilient-stream
 
-<a href="https://github.com/Elite407/resilient-stream">Source</a>
+<a href="https://github.com/Elite407/resilient-stream">Source</a> · <a href="https://pranamya-sanghvi-portfolio.vercel.app/#work/file-distribution">Case study</a>
 
-<p align="left">Topic-based binary file distribution engine in C over raw TCP sockets and POSIX threads with a 9-byte binary protocol, stateful byte-offset checkpoint resumption (26.8× throughput vs stateless at 2% fault injection), and modulo-partitioned parallel streaming (4.86× speedup).</p>
+<p align="left">Topic-based binary file distribution engine in C over raw TCP sockets and POSIX threads (team of 6; I built the 9-byte binary protocol, the multi-threaded server, the test harness and CI). Byte-offset checkpoint resumption kept 1.34 MB/s at 2% injected faults where restart-from-zero fell to 0.05 MB/s, and modulo-partitioned parallel streaming gave a 4.86× speedup with 4 streams.</p>
 
 `C` `POSIX Sockets` `pthreads` `GitHub Actions`
 
@@ -234,9 +234,9 @@ class Pranamya:
 
 ### ⚡ TCP Auction System
 
-<a href="https://github.com/Elite407/tcp-auction-system">Source</a>
+<a href="https://github.com/Elite407/tcp-auction-system">Source</a> · <a href="https://pranamya-sanghvi-portfolio.vercel.app/#work/tcp-auction">Case study</a>
 
-<p align="left">Multi-threaded real-time auction server in pure C handling concurrent clients across 5 pthreads, C11 <code>_Atomic</code> lock-free global state, a 3-byte packed TLV binary protocol, PING/PONG heartbeats, and sequence-guarded inactivity finalization.</p>
+<p align="left">Multi-threaded real-time auction server in pure C: 5 pthreads synchronised with mutexes and condition variables (plus C11 <code>_Atomic</code> flags for simple shared state), a 3-byte packed TLV binary protocol, PING/PONG heartbeats that evict dead clients, and sequence-guarded inactivity finalization.</p>
 
 `C` `POSIX Threads` `TCP/IP` `TLV Protocol`
 
