@@ -37,7 +37,7 @@ class Pranamya:
     def get_focus(self):
         return {
             "building": [
-                "MySlate — Spring Boot + React + PostgreSQL learning platform (7.7s → 118ms p95)",
+                "MySlate — K–3 AI tutor: Spring Boot + Python + React + PostgreSQL (v1: 7.7s → 118ms p95)",
                 "PointNote — AI visual spatial study tutor (FastAPI + OpenCV + Gemini)",
                 "Retail Sales Forecasting — LightGBM + SHAP + GenAI analyst on 3.4M rows",
                 "resilient-stream & tcp-auction-system — Concurrent networked systems in C"
@@ -177,9 +177,9 @@ class Pranamya:
 
 <a href="https://github.com/Elite407/MySlate">Source</a> · <a href="https://pranamya-sanghvi-portfolio.vercel.app/#work/myslate">Case study</a>
 
-<p align="left">Full-stack e-learning platform with 51 REST endpoints across 9 tables, JWT/OAuth2 auth, and a React frontend. Diagnosed a 5N+1 query bottleneck and cut catalog p95 latency from 7.7s to 118ms (65×) using batched JPQL and Caffeine cache under k6 load, backed by 566 JUnit/Mockito tests.</p>
+<p align="left">1-on-1 AI tutor for children aged 4–9: adaptive knowledge tracing, deterministic-first diagnosis of common reading, writing and arithmetic mistakes with a Gemini fallback, and child-safety guardrails. In its first version, a course platform, I diagnosed a 5N+1 query bottleneck and cut catalog p95 latency from 7.7s to 118ms (65×) with batched JPQL and a Caffeine cache under k6 load, backed by 566 JUnit/Mockito tests (<a href="https://github.com/Elite407/MySlate/blob/main/benchmarks/results/OPTIMIZATION-REPORT.md">benchmark report</a>).</p>
 
-`Java` `Spring Boot` `React` `PostgreSQL` `Caffeine` `Redis` `Docker` `k6`
+`Java` `Spring Boot` `Python` `Gemini` `React` `PostgreSQL` `Redis` `Caffeine` `k6`
 
 </td>
 <td width="50%" valign="top" align="center">
